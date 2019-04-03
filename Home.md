@@ -15,10 +15,10 @@ Adres: Located in Hardin, Texas 77561-0878 ,P. O. Box 878 (55 minutes east of Ho
 * Kwaliteit foto's te laag  
 * Sommige van de links werken niet  
 * Main menu ontbreekt  
-Objectives  
+# Objectives  
 * Grote klanten in Emiraten bereiken  
 * Meer hits, groter bereik van potentiele klanten  
 * Duidelijke stats van paarden, vb. leeftijd, stamboom, verzorging, voeding, prestaties  
 * Klant heeft graag reclame van derden op site. Extra inkomsten  
-Target audience  
+# Target audience  
 * Rijke klanten in Verenigde Emiraten, enz, klanten die investeren in renpaarden. Hogere verkoop, en  bereikbaarheid tot dit clienteel  
