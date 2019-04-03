@@ -6,7 +6,7 @@ e-mail: LKidder328@aol.com
 Telephone number: (281) 726-4545  
 Adres: Located in Hardin, Texas 77561-0878 ,P. O. Box 878 (55 minutes east of Houston) Social media: Facebook  
 
-Problems with current website:  
+# Problems with current website:  
 *Te lang  
 *Geen structuur 'chaotisch' Veel te druk, oogt niet professioneel  
 *Te weinig bezoekers (hits)  
